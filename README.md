@@ -1,8 +1,6 @@
 # Bistability Analysis of a Hybrid Notch–Delta Signaling Model
 
-Julia codes for the paper *"Bistability Analysis of a Hybrid Notch-Delta Signaling Model in a Single Cell Interacting with Fixed External Proteins"*.
-
-**Authors:** Yuxin Liang, Ling Xue, Kun Zhao, Xiaoming Zheng
+Julia codes for the paper *"Yuxin Liang, Ling Xue, Kun Zhao, and Xiaoming Zheng, Bistability analysis of a hybrid Notch–Delta signaling model in a single cell interacting with fixed external proteins, Mathematical Biosciences, 400 (2026), 109784."*.
 
 Each script is self-contained and writes its figure to a PNG of the same base name. Run a script from the Julia REPL with `include("script.jl")`. The first run in a session is slow because of Julia's just-in-time compilation; subsequent runs are fast. Every script prints its running time when it finishes.
 
