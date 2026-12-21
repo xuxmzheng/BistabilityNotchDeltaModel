@@ -2,6 +2,12 @@
 
 Julia codes for the paper *"Yuxin Liang, Ling Xue, Kun Zhao, and Xiaoming Zheng, Bistability analysis of a hybrid Notch–Delta signaling model in a single cell interacting with fixed external proteins, Mathematical Biosciences, 400 (2026), 109784."*.
 
+## Publication
+
+Yuxin Liang, Ling Xue, Kun Zhao, and Xiaoming Zheng,
+[Bistability analysis of a hybrid Notch–Delta signaling model in a single cell interacting with fixed external proteins](https://doi.org/10.1016/j.mbs.2026.109784),
+*Mathematical Biosciences*, **400** (2026), 109784.
+
 Each script is self-contained and writes its figure to a PNG of the same base name. Run a script from the Julia REPL with `include("script.jl")`. The first run in a session is slow because of Julia's just-in-time compilation; subsequent runs are fast. Every script prints its running time when it finishes.
 
 **Requirements:** `DifferentialEquations`, `CairoMakie`, `LaTeXStrings`, `Roots`. The script `tikhonov_convergence.jl` additionally uses `Plots` and `PythonPlot` (matplotlib backend).
